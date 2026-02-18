@@ -5,7 +5,7 @@ I'm a **software developer** with a primary focus on building scalable **backend
 
 ---
 
-### 🛠️ Aliyar's Tech Stack
+### 🛠️ Tech Stack
 
 <p align="left">
   <a href="https://www.java.com/" target="_blank">
