@@ -58,12 +58,6 @@ I'm a **software developer** with a primary focus on building scalable **backend
 </p>
 
 ---
-
-## 🚀 Achievements & Plans
-- 🌱 **Currently learning**: Advanced Algorithms and Distributed Systems  
-- 📚 **Planning to study**: `Feature Sliced Design` (FSD) for scalable frontend  
-- 🛠️ **Main Project**: [Clone Trello](https://github.com/aliyarerbolatov12-maker/clone-trello)
-
 ## 📊 GitHub Analytics
 
 <p align="left">
